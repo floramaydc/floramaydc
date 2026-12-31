@@ -1,7 +1,6 @@
 # Hi, I'm Flora May
 
-Senior Product Designer at Microsoft Security, working on AI agents,
-developer platforms and design engineering.
+I'm a designer who started as an engineer.
 
 ## Toybox
 
@@ -16,3 +15,5 @@ accessibility and usability, and review together, with your own AI agent.
 ## Elsewhere
 
 [Portfolio](https://www.floramaydc.com) · [LinkedIn](https://www.linkedin.com/in/floramaydelacruz) · [Toybox on Instagram](https://www.instagram.com/cdtoybox/)
+
+Day job: Senior Product Designer at Microsoft.

@@ -16,4 +16,4 @@ accessibility and usability, and review together, with your own AI agent.
 
 [Portfolio](https://www.floramaydc.com) · [LinkedIn](https://www.linkedin.com/in/floramaydelacruz) · [Toybox on Instagram](https://www.instagram.com/cdtoybox/)
 
-Day job: Senior Product Designer at Microsoft. Toybox is my own project, separate from my work at Microsoft.
+I'm also a Senior Product Designer at Microsoft.

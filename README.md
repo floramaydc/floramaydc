@@ -1,6 +1,6 @@
 # Hi, I'm Flora May
 
-I'm a designer who started as an engineer.
+I design and build AI-native products, from the vision to working code.
 
 ## Toybox
 
